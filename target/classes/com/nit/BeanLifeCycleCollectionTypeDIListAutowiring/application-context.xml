@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xmlns:c="http://www.springframework.org/schema/c"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+           
+         <bean class="com.nit.BeanLifeCycleCollectionTypeDIListAutowiring.Library" id="library1" init-method="init" destroy-method="destroy">
+         <property name="libraryName" value="Ram Library"></property>
+         <property name="libraryInChargePerson" value="Ram"></property>
+         <property name="contactNumber" value="987456321"></property>
+         <property name="genres">
+         <list>
+        	<value>Java</value> 
+        	<value>Science</value>
+        	<value>Python</value>
+        	<value>Spring</value>
+         </list>
+         </property>
+         </bean>
+         
+         <bean class="com.nit.BeanLifeCycleCollectionTypeDIListAutowiring.Library" id="library2" init-method="init">
+         <property name="libraryName" value="Uma Library"></property>
+         <property name="libraryInChargePerson" value="Uma"></property>
+         <property name="contactNumber" value="311156321"></property>
+         <property name="genres">
+         <list>
+        	<value>Java</value> 
+        	<value>Science</value>
+        	<value>Python</value>
+
+         </list>
+         </property>
+         </bean>
+         
+         <bean class="com.nit.BeanLifeCycleCollectionTypeDIListAutowiring.Library" id="library3" init-method="init">
+         <property name="libraryName" value="Dubey Library"></property>
+         <property name="libraryInChargePerson" value="Janardan"></property>
+         <property name="contactNumber" value="6584166"></property>
+         <property name="genres">
+         <list>
+        	<value>Java</value> 
+        	<value>Science</value>
+        	<value>Spring</value>
+         </list>
+         </property>
+         </bean>
+         
+         <bean class="com.nit.BeanLifeCycleCollectionTypeDIListAutowiring.Library" id="library4" init-method="init">
+         <property name="libraryName" value="Preti Library"></property>
+         <property name="libraryInChargePerson" value="Preti"></property>
+         <property name="contactNumber" value="14422315"></property>
+         <property name="genres">
+         <list>
+        	<value>Java</value> 
+        	<value>Science</value>
+        	<value>Python</value>
+        	<value>Spring</value>
+         </list>
+         </property>
+         </bean>
+         
+         <bean class="com.nit.BeanLifeCycleCollectionTypeDIListAutowiring.LibraryService" id="libraryServivce" autowire="byType">
+         </bean>
+</beans>
